@@ -1,0 +1,238 @@
+[gd_scene load_steps=22 format=3 uid="uid://bfscncvsltbc1"]
+
+[ext_resource type="Script" path="res://scene.gd" id="1_vwa03"]
+[ext_resource type="Script" path="res://animal.gd" id="2_2hlhc"]
+[ext_resource type="Texture2D" uid="uid://luxelckoxotl" path="res://blue.PNG" id="2_gf27e"]
+[ext_resource type="Texture2D" uid="uid://8demgytty4in" path="res://Animal game-20250807T174844Z-1-001/Animal game/UntitledArtwork1 - Layer 1.png" id="3_lmxdv"]
+[ext_resource type="AudioStream" uid="uid://yotebo1dv5a2" path="res://ES_Meow, Close - Epidemic Sound - 0365-1414.wav" id="3_qjyxd"]
+[ext_resource type="AudioStream" uid="uid://5wjqvgudmyfp" path="res://ES_Sweet Nina - Leimoti.mp3" id="4_uq3sh"]
+[ext_resource type="AudioStream" uid="uid://bwdqv3dla8wht" path="res://ES_Dog Barks - Epidemic Sound - 0075-0440.wav" id="4_xsd51"]
+[ext_resource type="AudioStream" uid="uid://ddgiju2d6k2yx" path="res://ES_Plastic Button, Press - Epidemic Sound.mp3" id="5_clat0"]
+[ext_resource type="AudioStream" uid="uid://dywnvtnfk7vwg" path="res://ES_Neigh 01 - Epidemic Sound - 0351-1711.wav" id="5_hl5ij"]
+[ext_resource type="Script" path="res://notes.gd" id="6_n70yq"]
+[ext_resource type="Texture2D" uid="uid://oajvbht5pww6" path="res://Animal game-20250807T174844Z-1-001/Animal game/UntitledArtwork1 - Layer 4.png" id="8_t8aq1"]
+[ext_resource type="AudioStream" uid="uid://cpk8pp450mrbv" path="res://children_cheering.mp3" id="9_gngxj"]
+[ext_resource type="Texture2D" uid="uid://dl416obb4te5" path="res://Animal game-20250807T174844Z-1-001/Animal game/UntitledArtwork1 - Layer 8.png" id="9_lmmfp"]
+[ext_resource type="Script" path="res://done_button.gd" id="10_m4kdc"]
+[ext_resource type="Texture2D" uid="uid://bwtj5x643wse8" path="res://Animal game-20250807T174844Z-1-001/Animal game/UntitledArtwork1 - Layer 12.png" id="10_rcffb"]
+[ext_resource type="Script" path="res://message.gd" id="11_dlhta"]
+[ext_resource type="Texture2D" uid="uid://bp4xdmge5tng4" path="res://Animal game-20250807T174844Z-1-001/Animal game/UntitledArtwork1 - Layer 11.png" id="11_vbkdt"]
+[ext_resource type="Texture2D" uid="uid://djsugsiryox82" path="res://Animal game-20250807T174844Z-1-001/Animal game/UntitledArtwork1 - Layer 13.png" id="16_5md16"]
+[ext_resource type="Texture2D" uid="uid://bfwefr07cmr6a" path="res://UntitledArtwork2 - Layer 11243.png" id="18_ydowf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f4h7m"]
+size = Vector2(944.741, 1561.39)
+
+[sub_resource type="GDScript" id="GDScript_r7kbw"]
+script/source = "extends TextureButton
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	get_tree().change_scene_to_file(\"res://end.tscn\")
+"
+
+[node name="Scene" type="Node2D"]
+position = Vector2(-7, -15)
+script = ExtResource("1_vwa03")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(325.5, 325)
+scale = Vector2(0.81118, 1.55131)
+texture = ExtResource("2_gf27e")
+
+[node name="Animal" type="Sprite2D" parent="."]
+position = Vector2(291.515, 269.971)
+scale = Vector2(0.203186, 0.187013)
+texture = ExtResource("3_lmxdv")
+script = ExtResource("2_2hlhc")
+
+[node name="meow" type="AudioStreamPlayer" parent="Animal"]
+stream = ExtResource("3_qjyxd")
+
+[node name="bark" type="AudioStreamPlayer" parent="Animal"]
+stream = ExtResource("4_xsd51")
+
+[node name="neigh" type="AudioStreamPlayer" parent="Animal"]
+stream = ExtResource("5_hl5ij")
+volume_db = -6.559
+
+[node name="Area2D" type="Area2D" parent="Animal"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Animal/Area2D"]
+position = Vector2(-54.0332, 74.8612)
+scale = Vector2(0.999999, 1)
+shape = SubResource("RectangleShape2D_f4h7m")
+
+[node name="Hat" type="Sprite2D" parent="."]
+position = Vector2(303.515, 283.971)
+scale = Vector2(0.243463, 0.219079)
+texture = ExtResource("8_t8aq1")
+
+[node name="Outfit" type="Sprite2D" parent="."]
+position = Vector2(299.515, 268.971)
+scale = Vector2(0.215015, 0.20864)
+texture = ExtResource("9_lmmfp")
+
+[node name="outfit_buttons" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="outfit_right_button" type="TextureButton" parent="outfit_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.694979
+anchor_bottom = -0.694979
+offset_left = 396.0
+offset_top = 242.799
+offset_right = 498.0
+offset_bottom = 344.799
+texture_normal = ExtResource("10_rcffb")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="outfit_left_button" type="TextureButton" parent="outfit_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.075
+anchor_top = -0.5
+anchor_right = -0.075
+anchor_bottom = -0.5
+offset_left = 47.0
+offset_top = 236.799
+offset_right = 157.0
+offset_bottom = 346.799
+texture_normal = ExtResource("11_vbkdt")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="animal_buttons" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="animal_right_button" type="TextureButton" parent="animal_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.05
+anchor_top = -0.294979
+anchor_right = -0.05
+anchor_bottom = -0.294979
+offset_left = 396.0
+offset_top = 342.799
+offset_right = 499.0
+offset_bottom = 445.799
+texture_normal = ExtResource("10_rcffb")
+ignore_texture_size = true
+stretch_mode = 0
+script = SubResource("GDScript_r7kbw")
+metadata/_edit_use_anchors_ = true
+
+[node name="animal_left_button" type="TextureButton" parent="animal_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.075
+anchor_top = -0.175
+anchor_right = -0.075
+anchor_bottom = -0.175
+offset_left = 43.0
+offset_top = 336.799
+offset_right = 159.0
+offset_bottom = 452.799
+texture_normal = ExtResource("11_vbkdt")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="hat_buttons" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="hat_right_button" type="TextureButton" parent="hat_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.025
+anchor_top = -0.944979
+anchor_right = -0.025
+anchor_bottom = -0.944979
+offset_left = 398.0
+offset_top = 139.799
+offset_right = 500.0
+offset_bottom = 241.799
+texture_normal = ExtResource("10_rcffb")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="hat_left_button" type="TextureButton" parent="hat_buttons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.075
+anchor_top = -0.875
+anchor_right = -0.075
+anchor_bottom = -0.875
+offset_left = 48.0
+offset_top = 137.799
+offset_right = 157.0
+offset_bottom = 246.799
+texture_normal = ExtResource("11_vbkdt")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="background_music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_uq3sh")
+volume_db = -14.392
+parameters/looping = true
+
+[node name="button_press" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_clat0")
+volume_db = -7.495
+
+[node name="children_cheering" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_gngxj")
+
+[node name="notes" type="Node" parent="."]
+script = ExtResource("6_n70yq")
+
+[node name="done_button" type="TextureButton" parent="."]
+offset_left = 182.0
+offset_top = 416.0
+offset_right = 365.0
+offset_bottom = 540.0
+texture_normal = ExtResource("16_5md16")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("10_m4kdc")
+metadata/_edit_use_anchors_ = true
+
+[node name="message" type="Sprite2D" parent="."]
+position = Vector2(284, 46.7992)
+scale = Vector2(0.238266, 0.220662)
+texture = ExtResource("18_ydowf")
+script = ExtResource("11_dlhta")
+
+[connection signal="input_event" from="Animal/Area2D" to="Animal" method="_on_area_2d_input_event"]
+[connection signal="pressed" from="outfit_buttons/outfit_right_button" to="Animal" method="_on_outfit_right_button_pressed"]
+[connection signal="pressed" from="outfit_buttons/outfit_left_button" to="Animal" method="_on_outfit_left_button_pressed"]
+[connection signal="pressed" from="animal_buttons/animal_right_button" to="Animal" method="_on_animal_right_button_pressed"]
+[connection signal="pressed" from="animal_buttons/animal_left_button" to="Animal" method="_on_animal_left_button_pressed"]
+[connection signal="pressed" from="hat_buttons/hat_right_button" to="Animal" method="_on_hat_right_button_pressed"]
+[connection signal="pressed" from="hat_buttons/hat_left_button" to="Animal" method="_on_hat_left_button_pressed"]
+[connection signal="pressed" from="done_button" to="done_button" method="_on_pressed"]
+[connection signal="pressed" from="done_button" to="message" method="_on_done_button_pressed"]

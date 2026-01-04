@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dywnvtnfk7vwg"
+path="res://.godot/imported/ES_Neigh 01 - Epidemic Sound - 0351-1711.wav-c202914960120c954131cf8e3600039c.sample"
+
+[deps]
+
+source_file="res://ES_Neigh 01 - Epidemic Sound - 0351-1711.wav"
+dest_files=["res://.godot/imported/ES_Neigh 01 - Epidemic Sound - 0351-1711.wav-c202914960120c954131cf8e3600039c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

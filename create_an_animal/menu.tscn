@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3 uid="uid://doicspwa7ly1a"]
+
+[ext_resource type="Texture2D" uid="uid://q5b0s77rptvc" path="res://pink.PNG" id="1_b1ylo"]
+[ext_resource type="Texture2D" uid="uid://hs5rk01yg8vb" path="res://UntitledArtwork2 - Layer 123.png" id="1_cmvlb"]
+[ext_resource type="AudioStream" uid="uid://pns34g3akual" path="res://ES_Spell, Cast, Buff, Power Up, Twinkle, Glimmer, Positive 08 - Epidemic Sound - 0073-1637.wav" id="1_glokv"]
+[ext_resource type="Script" path="res://button.gd" id="1_k3xpg"]
+[ext_resource type="Script" path="res://title.gd" id="3_drl8c"]
+[ext_resource type="Texture2D" uid="uid://1rgxx7bytwmn" path="res://UntitledArtwork2 - Layer 2.png" id="4_tn6vj"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Pink" type="Sprite2D" parent="."]
+position = Vector2(276, 278.5)
+scale = Vector2(0.71634, 1.37905)
+texture = ExtResource("1_b1ylo")
+
+[node name="Button" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 252.0
+offset_right = 392.0
+offset_bottom = 388.0
+texture_normal = ExtResource("1_cmvlb")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("1_k3xpg")
+
+[node name="play_button_press" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_glokv")
+
+[node name="title" type="Sprite2D" parent="."]
+position = Vector2(265, 330)
+scale = Vector2(0.206905, 0.206905)
+texture = ExtResource("4_tn6vj")
+script = ExtResource("3_drl8c")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button" to="title" method="_on_button_pressed"]

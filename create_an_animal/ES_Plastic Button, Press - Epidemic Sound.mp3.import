@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ddgiju2d6k2yx"
+path="res://.godot/imported/ES_Plastic Button, Press - Epidemic Sound.mp3-32b4611ee2503d2ef7890d27a77c6712.mp3str"
+
+[deps]
+
+source_file="res://ES_Plastic Button, Press - Epidemic Sound.mp3"
+dest_files=["res://.godot/imported/ES_Plastic Button, Press - Epidemic Sound.mp3-32b4611ee2503d2ef7890d27a77c6712.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

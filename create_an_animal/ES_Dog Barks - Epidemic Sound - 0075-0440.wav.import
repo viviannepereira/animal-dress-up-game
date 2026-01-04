@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bwdqv3dla8wht"
+path="res://.godot/imported/ES_Dog Barks - Epidemic Sound - 0075-0440.wav-e582fe38192a9b1be3ccd2a8ef2bb8d5.sample"
+
+[deps]
+
+source_file="res://ES_Dog Barks - Epidemic Sound - 0075-0440.wav"
+dest_files=["res://.godot/imported/ES_Dog Barks - Epidemic Sound - 0075-0440.wav-e582fe38192a9b1be3ccd2a8ef2bb8d5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

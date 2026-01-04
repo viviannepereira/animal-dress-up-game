@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://5wjqvgudmyfp"
+path="res://.godot/imported/ES_Sweet Nina - Leimoti.mp3-e1b3f04cfd6a04c9f6eea0dbcdff1d5b.mp3str"
+
+[deps]
+
+source_file="res://ES_Sweet Nina - Leimoti.mp3"
+dest_files=["res://.godot/imported/ES_Sweet Nina - Leimoti.mp3-e1b3f04cfd6a04c9f6eea0dbcdff1d5b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
